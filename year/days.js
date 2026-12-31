@@ -45,7 +45,7 @@ u|Soundtrack|If this month had one song, which one would it be and why?
 d|Your brain on chocolate|Smell and taste arrive in the brain close to the areas that handle memory and emotion. So yes, Nutella on bread is scientifically allowed to feel like home.
 m|A request|Please eat a proper meal today. Coffee is not a meal. I know you know. I'm saying it anyway.
 t|Strong and soft|People think you have to pick one. You've been doing both this whole time.
-c|Letter to later|Write two lines to yourself for the last day of this year. Save them in Just for Sanu.
+c|Letter to later|Write two lines to yourself for the last day of this year. Save them in the room that's just for you.
 m|Not just the 14th|Happy Valentine's, Bubu. The date is a bit of a cliche. Wanting to spend it with you isn't.
 u|Date night draft|Plan our next date in exactly three lines. Food, place, and one rule we both have to follow.
 d|Venus is slow|A day on Venus is longer than its year. It takes about 243 Earth days to spin once and about 225 to go around the Sun. Some Mondays feel exactly like that.
